@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - PhoneStore</title>
+  <meta name="description" content="View detailed specifications, reviews, and pricing for your favorite smartphone.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236c63ff'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='50' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="nav-mobile-overlay"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
+        PhoneStore
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="nav-action-btn" data-action="wishlist" aria-label="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="badge wishlist-count" style="display:none">0</span>
+        </button>
+        <button class="nav-action-btn" data-action="cart" aria-label="Shopping cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge cart-count" style="display:none">0</span>
+        </button>
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="product-detail">
+      <div class="container">
+        <div id="productDetailContent">
+          <div style="text-align:center;padding:100px 0">
+            <i class="fas fa-spinner fa-spin" style="font-size:2rem;color:var(--accent-1)"></i>
+            <p style="margin-top:16px;color:var(--text-muted)">Loading product details...</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex">
+            <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
+            PhoneStore
+          </a>
+          <p>Your premium destination for the latest smartphones. We bring you the best deals on top brands with exceptional customer service.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="shop.html?category=iPhone">iPhone</a>
+          <a href="shop.html?category=Samsung">Samsung</a>
+          <a href="shop.html?category=Xiaomi">Xiaomi</a>
+          <a href="shop.html?category=Oppo">Oppo</a>
+          <a href="shop.html?category=Realme">Realme</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Returns & Exchanges</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PhoneStore. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444"></i></p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="cartSidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-shopping-bag"></i> Shopping Cart</h3>
+      <button class="close-sidebar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <i class="fas fa-shopping-bag"></i>
+        <h3>Your cart is empty</h3>
+        <p>Looks like you haven't added anything yet.</p>
+      </div>
+    </div>
+    <div class="sidebar-footer" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span>₹0</span>
+      </div>
+      <button class="btn btn-primary">Checkout <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <aside class="sidebar" id="wishlistSidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-heart"></i> Wishlist</h3>
+      <button class="close-sidebar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <i class="fas fa-heart"></i>
+        <h3>Your wishlist is empty</h3>
+        <p>Save your favorite items here.</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast-container"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>

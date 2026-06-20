@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - PhoneStore</title>
+  <meta name="description" content="Get in touch with PhoneStore. Visit our store, call us, or send a message. We're here to help 24/7.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%236c63ff'/%3E%3Cstop offset='100%25' stop-color='%23a855f7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='20' fill='url(%23g)'/%3E%3Ctext x='50' y='68' font-family='Arial' font-size='50' font-weight='bold' fill='white' text-anchor='middle'%3EP%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <div class="nav-mobile-overlay"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
+        PhoneStore
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="shop.html">Shop</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="theme-toggle" aria-label="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="nav-action-btn" data-action="wishlist" aria-label="Wishlist">
+          <i class="fas fa-heart"></i>
+          <span class="badge wishlist-count" style="display:none">0</span>
+        </button>
+        <button class="nav-action-btn" data-action="cart" aria-label="Shopping cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="badge cart-count" style="display:none">0</span>
+        </button>
+        <div class="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <span class="section-label">Contact</span>
+        <h1 class="section-title">Get In <span class="text-gradient">Touch</span></h1>
+        <p class="section-subtitle" style="margin:0 auto">Have a question? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="contact-content">
+          <div class="fade-in-left">
+            <div class="contact-info-grid">
+              <div class="contact-info-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h4>Visit Us</h4>
+                <p>123 Tech Park,<br>Silicon Valley, CA 94025</p>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-phone-alt"></i>
+                <h4>Call Us</h4>
+                <p>+1 (555) 123-4567<br>Mon-Sat, 9AM-8PM</p>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-envelope"></i>
+                <h4>Email Us</h4>
+                <p>support@phonestore.com<br>sales@phonestore.com</p>
+              </div>
+              <div class="contact-info-item">
+                <i class="fas fa-clock"></i>
+                <h4>Working Hours</h4>
+                <p>Mon-Sat: 9AM - 8PM<br>Sun: 10AM - 6PM</p>
+              </div>
+            </div>
+            <div class="map-container">
+              <div class="map-placeholder">
+                <i class="fas fa-map-marked-alt"></i>
+                <p>Google Maps Integration</p>
+                <p style="font-size:0.85rem">123 Tech Park, Silicon Valley, CA 94025</p>
+              </div>
+            </div>
+          </div>
+          <div class="fade-in-right">
+            <div class="contact-form-card">
+              <h2>Send a <span class="text-gradient">Message</span></h2>
+              <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+              <form id="contactForm">
+                <div class="form-row">
+                  <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                  </div>
+                  <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                  </div>
+                </div>
+                <div class="form-group">
+                  <label for="subject">Subject</label>
+                  <select id="subject">
+                    <option value="">Select a subject</option>
+                    <option value="order">Order Inquiry</option>
+                    <option value="product">Product Question</option>
+                    <option value="return">Return & Exchange</option>
+                    <option value="support">Technical Support</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="message">Your Message</label>
+                  <textarea id="message" placeholder="Write your message here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo" style="margin-bottom:16px;display:inline-flex">
+            <div class="logo-icon"><i class="fas fa-mobile-alt"></i></div>
+            PhoneStore
+          </a>
+          <p>Your premium destination for the latest smartphones. We bring you the best deals on top brands with exceptional customer service.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Categories</h4>
+          <a href="shop.html?category=iPhone">iPhone</a>
+          <a href="shop.html?category=Samsung">Samsung</a>
+          <a href="shop.html?category=Xiaomi">Xiaomi</a>
+          <a href="shop.html?category=Oppo">Oppo</a>
+          <a href="shop.html?category=Realme">Realme</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="contact.html">Contact Us</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Returns & Exchanges</a>
+          <a href="#">FAQ</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 PhoneStore. All rights reserved. Made with <i class="fas fa-heart" style="color:#ef4444"></i></p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar" id="cartSidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-shopping-bag"></i> Shopping Cart</h3>
+      <button class="close-sidebar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <i class="fas fa-shopping-bag"></i>
+        <h3>Your cart is empty</h3>
+        <p>Looks like you haven't added anything yet.</p>
+      </div>
+    </div>
+    <div class="sidebar-footer" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span>₹0</span>
+      </div>
+      <button class="btn btn-primary">Checkout <i class="fas fa-arrow-right"></i></button>
+    </div>
+  </aside>
+
+  <aside class="sidebar" id="wishlistSidebar">
+    <div class="sidebar-header">
+      <h3><i class="fas fa-heart"></i> Wishlist</h3>
+      <button class="close-sidebar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="sidebar-body">
+      <div class="sidebar-empty">
+        <i class="fas fa-heart"></i>
+        <h3>Your wishlist is empty</h3>
+        <p>Save your favorite items here.</p>
+      </div>
+    </div>
+  </aside>
+
+  <div class="toast-container"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
